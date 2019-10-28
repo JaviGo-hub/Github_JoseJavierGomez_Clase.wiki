@@ -2,9 +2,5 @@
 
 En la siguiente Wiki veremos 6 tipos diferentes de patos:
 
-* [Pato colorado]
-* Pato doméstico
-* Pato de Torrente
-* Pato suirirí bicolor
-* Pato zambullidor
-* Pato Real
+* [Pato de Torrente]
+* [Pato zambullidor]
